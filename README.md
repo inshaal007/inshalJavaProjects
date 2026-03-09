@@ -1,5 +1,5 @@
 # inshalJavaProjects
-magicSquareCheck code for a 2d array of matrix 3*3
+//magicSquareCheck code for a 2d array of matrix 3*3
 public class magicSquareChecker {
     public static void main(String[] args) {
         int[][] a = {{1, 5, 9}, {7, 6, 2}, {4, 3, 8}};
